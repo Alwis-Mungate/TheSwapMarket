@@ -14,7 +14,7 @@ A peer-to-peer marketplace built with the Laravel ecosystem.
 | **Laravel Fortify** | 1.37 | Authentication — login, register, 2FA, passkeys |
 | **Tailwind CSS** | 4.3 | Utility-first CSS framework |
 | **Pest** | 4.7 | Testing framework |
-| **SQLite** | — | Database engine |
+| **MySQL** | — | Database engine |
 | **Laravel Herd** | — | Local development server |
 
 ## Features

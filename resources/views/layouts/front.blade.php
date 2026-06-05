@@ -10,7 +10,7 @@
     <meta name="description"
         content="The Swap Market - a peer-to-peer marketplace for buying and selling pre-loved goods.">
     <!-- favicon icon -->
-    <link rel="shortcut icon" href="{{ asset('front/images/favicon.png') }}">
+    <link rel="shortcut icon" href="{{asset('logo.png')}}">
     <link rel="apple-touch-icon" href="{{ asset('front/images/apple-touch-icon-57x57.png') }}">
     <link rel="apple-touch-icon" sizes="72x72" href="{{ asset('front/images/apple-touch-icon-72x72.png') }}">
     <link rel="apple-touch-icon" sizes="114x114" href="{{ asset('front/images/apple-touch-icon-114x114.png') }}">
@@ -52,9 +52,11 @@
                     </div>
                 </div>
                 <div class="col-lg-2 justify-content-end justify-content-lg-center">
-                    <a class="navbar-brand alt-font fw-700 fs-22 text-dark-gray" href="{{ route('home') }}">
-                        The Swap Market
-                    </a>
+                   <a class="navbar-brand" href="{{route('home')}}">
+                            <img src="{{asset('logo.png')}}" data-at2x="{{asset('logo.png')}}" alt="" class="default-logo" width="108" height="49">
+                            <img src="{{asset('logo.png')}}" data-at2x="{{asset('logo.png')}}" alt="" class="alt-logo" width="0" height="0">
+                            <img src="{{asset('logo.png')}}" data-at2x="{{asset('logo.png')}}" alt="" class="mobile-logo" width="0" height="0"> 
+                        </a>
                 </div>
                 <div class="col-auto col-lg-5 justify-content-end ms-auto md-pe-0">
                     <div class="header-icon">

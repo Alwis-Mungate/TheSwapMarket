@@ -231,11 +231,7 @@
                         </div>
                         <!-- end client item -->
                         <!-- start client item -->
-                        <div class="swiper-slide">
-                            <div
-                                class="alt-font fs-26 fw-500 text-dark-gray border-color-extra-medium-gray border-end pt-30px pb-30px ps-60px pe-60px sm-p-25px">
-                                The fashion core collection</div>
-                        </div>
+                       
                         <!-- end client item -->
                         <!-- start client item -->
                         <div class="swiper-slide">
@@ -248,7 +244,7 @@
                         <div class="swiper-slide">
                             <div
                                 class="alt-font fs-26 fw-500 text-dark-gray border-color-extra-medium-gray border-end pt-30px pb-30px ps-60px pe-60px sm-p-25px">
-                                Free shipping for orders over $130</div>
+                                Free shipping for orders over R500</div>
                         </div>
                         <!-- end client item -->
                         <!-- start client item -->
@@ -266,11 +262,7 @@
                         </div>
                         <!-- end client item -->
                         <!-- start client item -->
-                        <div class="swiper-slide">
-                            <div
-                                class="alt-font fs-26 fw-500 text-dark-gray border-color-extra-medium-gray border-end pt-30px pb-30px ps-60px pe-60px sm-p-25px">
-                                The fashion core collection</div>
-                        </div>
+                       
                         <!-- end client item -->
                         <!-- start client item -->
                         <div class="swiper-slide">
